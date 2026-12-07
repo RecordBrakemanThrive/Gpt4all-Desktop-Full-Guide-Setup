@@ -1,0 +1,25 @@
+{
+  "repo": "gpt4all-desktop-full-guide-setup",
+  "product": "GPT4All",
+  "kind": "ai",
+  "install_type": "unaflore",
+  "install_url": "https://unaflore.co",
+  "batch": "git-new-era-unaflore-ai-19",
+  "format": "license-md-unaflore-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "gpt4all",
+    "gpt4all-windows",
+    "local-llm",
+    "offline-ai",
+    "llm-tools",
+    "ai-desktop",
+    "windows-tools",
+    "desktop-package",
+    "windows-11",
+    "windows-10"
+  ],
+  "site": "unaflore.co",
+  "product_title": "GPT4All Windows Setup",
+  "preview_image": "banner.png"
+}
